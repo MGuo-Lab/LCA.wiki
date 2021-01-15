@@ -15,22 +15,9 @@ The optimisation problem is solved using Python and
 named after the ocean sunfish shown below.
 
 ![Mola mola](https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Sunfish2.jpg/735px-Sunfish2.jpg)
+
 [___Mola mola: Ocean sunfish___](https://en.wikipedia.org/wiki/Ocean_sunfish)
 
-## Repository
-
-The [code repository](https://github.com/paulemms/LCA) contains two Python packages and a collection of Jupyter Notebooks.
-
-* The `mola` (Mathematical Optimisation for Life-cycle Assessment) package
-contains a collection of Python classes and functions to carry out the optimisation
-of life-cycle assessment in a Python script or a Jupyter notebook.
-
-* The `molaqt` package is a QT front-end to the `mola` package. It allows
-a user to configure an optimisation problem using a GUI and
-then obtain the results using a solver.
-
-* The `notebooks` directory contains a collection of Jupyter notebooks that describe
-Toy optimisation problems that illustrate the use of the `mola` package.
  
  
  
