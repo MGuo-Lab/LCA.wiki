@@ -11,8 +11,8 @@ of generating a product or service using an openLCA (http://www.openlca.org) dat
 processes and flows. 
 
 The optimisation problem is solved using Python and
-[pyomo](http://www.pyomo.org/) in a Python packaged called `mola`. The package is 
-named after the ocean sunfish shown below.
+[pyomo](http://www.pyomo.org/) in a Python packaged called `mola`. The Github code repository page is [here](https://github.com/paulemms/LCA).
+The Python package is named after the ocean sunfish shown below.
 
 ![Mola mola](https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Sunfish2.jpg/735px-Sunfish2.jpg)
 
